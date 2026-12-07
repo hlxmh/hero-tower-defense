@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/HeroTD.sln",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "test",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["test", "--solution", "${workspaceFolder}/HeroTD.sln"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": "$msCompile",
+      "group": "test"
+    },
+    {
+      "label": "smoke-test",
+      "command": "${workspaceFolder}/scripts/smoke-test.sh",
+      "type": "process",
+      "args": ["editor"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "export",
+      "command": "${workspaceFolder}/scripts/export.sh",
+      "type": "process",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

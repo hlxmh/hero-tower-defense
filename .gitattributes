@@ -1,0 +1,37 @@
+* text=auto eol=lf
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.bmp binary
+*.tga binary
+*.ico binary
+*.psd binary
+*.exr binary
+*.hdr binary
+
+# 3D models
+*.glb binary
+*.fbx binary
+*.blend binary
+
+# Audio
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.flac binary
+
+# Fonts
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+
+# Archives / misc
+*.zip binary
+*.pdf binary
+*.dll binary
+*.exe binary
