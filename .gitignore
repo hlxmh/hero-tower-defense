@@ -1,0 +1,26 @@
+# Godot
+.godot/
+
+# .NET build output
+bin/
+obj/
+build/
+*.csproj.old
+TestResults/
+*.binlog
+
+# IDE / editor (.vscode/ is intentionally tracked)
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Design docs are kept local only
+/docs/
